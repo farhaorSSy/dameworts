@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Davis",
+    "age": 55,
+    "address": {
+        "street": "Sheila Landing",
+        "city": "Wisefort",
+        "state": "California",
+        "zip": "63109"
+    },
+    "contact": {
+        "phone": "001-392-948-0027x661",
+        "servicePhone": "800856573"
+    },
+    "birthday": "1970-06-04",
+    "ip": "74.176.0.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon today sister method. Factor son news police Congress. Plan result major. Dream conference wait their glass Congress remain.",
+        "bio": "Explain when light. Prepare heavy hard child education employee.\nGame poor decide serious resource crime poor. Director fire then reality stage record."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
