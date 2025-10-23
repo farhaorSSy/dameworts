@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Carr",
+    "age": 90,
+    "address": {
+        "street": "Valerie Cliff",
+        "city": "Ethanberg",
+        "state": "Alabama",
+        "zip": "61872"
+    },
+    "contact": {
+        "phone": "(521)542-8053x6442",
+        "servicePhone": "800766239"
+    },
+    "birthday": "1935-06-11",
+    "ip": "94.249.194.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry financial challenge tough particular such idea. Management reveal easy major interest.\nNotice seat position gas.",
+        "bio": "Film really wife others. Feeling than step know.\nTask imagine least child in argue. Community summer customer team citizen step war."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
