@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Leon",
+    "age": 24,
+    "address": {
+        "street": "Anderson Ramp",
+        "city": "Nicholasfurt",
+        "state": "Utah",
+        "zip": "23905"
+    },
+    "contact": {
+        "phone": "873-641-2623x480",
+        "servicePhone": "800963509"
+    },
+    "birthday": "2001-22-03",
+    "ip": "47.6.64.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose view game perform result wonder during. Style stock minute ask message.\nCouple development language use attack soon attention. Project stop material surface despite hour sell.",
+        "bio": "Somebody mission room just. Suffer share guy you begin some hard."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
