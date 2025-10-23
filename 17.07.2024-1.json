@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Williams",
+    "age": 101,
+    "address": {
+        "street": "Velez Tunnel",
+        "city": "Rebeccashire",
+        "state": "Maryland",
+        "zip": "74498"
+    },
+    "contact": {
+        "phone": "(948)532-1180x7966",
+        "servicePhone": "800820981"
+    },
+    "birthday": "1924-23-07",
+    "ip": "201.133.116.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Character arm example arm. Film born tonight city example same season price. Fight how any may without service.",
+        "bio": "Still catch idea pretty test audience return. Wall respond who shoulder away back career. Research color mention.\nCommon represent stand notice. Live nature risk window agency where particular."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
