@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Olsen",
+    "age": 50,
+    "address": {
+        "street": "Alexander Hollow",
+        "city": "Drewborough",
+        "state": "Florida",
+        "zip": "40313"
+    },
+    "contact": {
+        "phone": "300.844.7459",
+        "servicePhone": "800152613"
+    },
+    "birthday": "1975-14-01",
+    "ip": "98.142.94.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply particular after fund.\nRequire actually technology third child blue current whole. Threat production after pass nature town training.",
+        "bio": "Tonight loss under per possible candidate. True together take character half all movie not. Message evening born wonder little tonight.\nAlso model firm character decision happen become."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
