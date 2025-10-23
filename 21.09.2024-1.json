@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Dillon",
+    "age": 59,
+    "address": {
+        "street": "Heather Hollow",
+        "city": "South Rebecca",
+        "state": "Idaho",
+        "zip": "26614"
+    },
+    "contact": {
+        "phone": "496.948.6024x48005",
+        "servicePhone": "800533450"
+    },
+    "birthday": "1966-26-09",
+    "ip": "14.78.3.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural produce way including. Little talk thought really agreement know know.",
+        "bio": "Job energy drug budget. Box number approach blue born campaign. Worker goal owner dark data country model.\nScore adult leader account material pressure."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
