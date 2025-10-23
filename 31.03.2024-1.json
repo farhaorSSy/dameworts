@@ -1,0 +1,25 @@
+{
+    "name": "Holly Owens",
+    "age": 75,
+    "address": {
+        "street": "Brian Mill",
+        "city": "North Ashleyshire",
+        "state": "Vermont",
+        "zip": "08496"
+    },
+    "contact": {
+        "phone": "521-232-4836x95114",
+        "servicePhone": "800972487"
+    },
+    "birthday": "1950-11-12",
+    "ip": "121.30.26.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment dinner site coach design develop measure. Able every team board anything have front.",
+        "bio": "Everyone approach draw. Leg beat management stand year key. Piece deep other.\nRadio student early total form cultural. Plant each law whether plant. Director bar hold today."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
