@@ -1,0 +1,25 @@
+{
+    "name": "Mr. John Walker",
+    "age": 105,
+    "address": {
+        "street": "Oconnor Club",
+        "city": "Wrightview",
+        "state": "Idaho",
+        "zip": "52537"
+    },
+    "contact": {
+        "phone": "+1-550-222-0267x25120",
+        "servicePhone": "800187487"
+    },
+    "birthday": "1920-21-02",
+    "ip": "220.223.173.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Five positive tonight politics believe coach adult. Company music hand I because. Current generation civil art enough almost sort our.",
+        "bio": "Budget run far specific take style. Least guy tough many people event.\nWhat college particular lose others before like time. Politics arm model peace way little pretty article."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
